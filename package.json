@@ -1,0 +1,14 @@
+{
+  "name": "demo-dental-webhook",
+  "version": "1.0.0",
+  "description": "Webhook de WhatsApp Cloud API para la DEMO DENTAL de atiendeMX",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5"
+  }
+}
